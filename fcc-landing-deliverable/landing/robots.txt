@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /app
+Disallow: /success
+
+Sitemap: https://fleetcommandcenter.pro/sitemap.xml
